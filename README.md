@@ -1,73 +1,79 @@
-# Hi, I'm Aayusha Adhikari 
+<h1 align="center">Hi, I'm Aayusha Adhikari 👋</h1>
 
- Computer Science Student at Texas State University
+<p align="center">
+  <strong>Computer Science Student · Data Analytics Minor · Aspiring Data Scientist</strong>
+</p>
 
- Interested in Data Analytics, Business Intelligence, Research, and Software Development
- International Student from Nepal
+<p align="center">
+  Texas State University · Nepal → Texas
+</p>
 
-## Featured Projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/aayusha-adhikari-a162923b3">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-### Gophle Momo Business Analytics
+*About Me
 
-Developed an end-to-end business analytics solution using Python, SQL, Excel, SQLite, and Power BI. Analyzed sales performance, customer behavior, expenses, profitability, and business KPIs.
+ -Junior studying Computer Science with a minor in Data Analytics at Texas State University
 
-**Skills:** Python, Pandas, SQL, Power BI, Excel, Data Visualization
+ -Interested in data science, business intelligence, research, and human-centered software
 
----
+ -Supporting research operations as a THRC Student Fellow
 
-###  I AM U – From One Girlie to Another
+ -Currently strengthening my skills in statistics, SQL, Power BI, Python, and C++
 
-I AM U is a wellness and self-care web application created for girls navigating the challenges of academics, relationships, self-confidence, stress, homesickness, and everyday life.
+ -I enjoy turning real-life questions into practical, data-informed projects
 
-Designed with empathy and understanding, the platform encourages users to check in with themselves, track moods, journal thoughts, build positive habits, and receive uplifting support.
+ -Outside of tech, I love dancing, traveling, and discovering new places
 
-The idea behind I AM U is simple:
+Featured Projects
+| Project | What It Demonstrates | Technologies |
+|---|---|---|
+| [Gophle Momo Business Analytics](https://github.com/aayushaa-glitch/gophle-momo-business-analytics) | Analysis of sales, customers, marketing, profitability, and growth strategy for a Nepali food startup | Python, Pandas, SQL, SQLite, Excel, Power BI |
+| [I AM U](https://github.com/aayushaa-glitch/IAMU) | A wellness web app supporting mood check-ins, reflection, and healthy self-care habits | HTML, CSS, JavaScript, UX Design |
+| [Netflix Content Analysis](https://github.com/aayushaa-glitch/Netflix-Data-Analysis) | Analysis of Netflix genres, countries, ratings, and release trends | Python, Pandas, Matplotlib |
 
-**From one girlie to another, you are seen, you are heard, and you do not have to go through everything alone.**
+*Technical Toolkit
 
-Built with the goal of combining technology and emotional well-being, I AM U focuses on creating a supportive digital space where girls can prioritize themselves and their mental wellness.
+-Languages
 
-**Skills:** HTML, CSS, JavaScript, Front-End Development, User Experience Design, Problem Solving
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
----
+-Data, BI & Tools
 
-### Netflix Data Analysis
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+</p>
 
-Analyzed Netflix content trends using Python and data visualization techniques to identify patterns in genres, content types, and release years.
+*Currently Building
 
-**Skills:** Python, Pandas, Matplotlib, Data Cleaning
+-Improving my analytics projects with clearer business questions, reproducible workflows, and stronger visual storytelling
 
----
+-Exploring an AI-assisted retail security system for detecting unusual checkout activity
 
-## Technical Skills
+-Building a portfolio that connects software development, data analysis, and meaningful real-world problems
 
-* Python
-* SQL
-* Power BI
-* Excel
-* Pandas
-* Matplotlib
-* HTML
-* CSS
-* JavaScript
-* Git & GitHub
+*Let's Connect
 
-## Connect With Me
+I'm open to internships, student collaborations, research opportunities, and data-focused projects.
 
-* LinkedIn: www.linkedin.com/in/aayusha-adhikari-a162923b3
-* GitHub: https://github.com/aayushaa-glitch
+📍 Texas  ·  🔗 LinkedIn
 
-<!--
-**aayushaa-glitch/aayushaa-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
