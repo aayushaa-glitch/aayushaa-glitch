@@ -14,30 +14,30 @@
   </a>
 </p>
 
-*About Me
+## About Me
 
- -Junior studying Computer Science with a minor in Data Analytics at Texas State University
+ - Junior studying Computer Science with a minor in Data Analytics at Texas State University
 
- -Interested in data science, business intelligence, research, and human-centered software
+ - Interested in data science, business intelligence, research, and human-centered software
 
- -Supporting research operations as a THRC Student Fellow
+ - Supporting research operations as a THRC Student Fellow
 
- -Currently strengthening my skills in statistics, SQL, Power BI, Python, and C++
+ - Currently strengthening my skills in statistics, SQL, Power BI, Python, and C++
 
- -I enjoy turning real-life questions into practical, data-informed projects
+ - I enjoy turning real-life questions into practical, data-informed projects
 
- -Outside of tech, I love dancing, traveling, and discovering new places
+ - Outside of tech, I love dancing, traveling, and discovering new places
 
-Featured Projects
+## Featured Projects
 | Project | What It Demonstrates | Technologies |
 |---|---|---|
 | [Gophle Momo Business Analytics](https://github.com/aayushaa-glitch/gophle-momo-business-analytics) | Analysis of sales, customers, marketing, profitability, and growth strategy for a Nepali food startup | Python, Pandas, SQL, SQLite, Excel, Power BI |
 | [I AM U](https://github.com/aayushaa-glitch/IAMU) | A wellness web app supporting mood check-ins, reflection, and healthy self-care habits | HTML, CSS, JavaScript, UX Design |
 | [Netflix Content Analysis](https://github.com/aayushaa-glitch/Netflix-Data-Analysis) | Analysis of Netflix genres, countries, ratings, and release trends | Python, Pandas, Matplotlib |
 
-*Technical Toolkit
+## Technical Toolkit
 
--Languages
+### Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -48,7 +48,7 @@ Featured Projects
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
--Data, BI & Tools
+### Data, BI & Tools
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -60,20 +60,16 @@ Featured Projects
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
-*Currently Building
+## Currently Building
 
--Improving my analytics projects with clearer business questions, reproducible workflows, and stronger visual storytelling
+- Improving my analytics projects with clearer business questions, reproducible workflows, and stronger visual storytelling
 
--Exploring an AI-assisted retail security system for detecting unusual checkout activity
+- Exploring an AI-assisted retail security system for detecting unusual checkout activity
 
--Building a portfolio that connects software development, data analysis, and meaningful real-world problems
+- Building a portfolio that connects software development, data analysis, and meaningful real-world problems
 
-*Let's Connect
+## Let's Connect
 
-I'm open to internships, student collaborations, research opportunities, and data-focused projects.
-
-📍 Texas  ·  🔗 LinkedIn
-
-
+📍 Texas &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/aayusha-adhikari-a162923b3)
 
 
