@@ -64,8 +64,6 @@
 
 - Improving my analytics projects with clearer business questions, reproducible workflows, and stronger visual storytelling
 
-- Exploring an AI-assisted retail security system for detecting unusual checkout activity
-
 - Building a portfolio that connects software development, data analysis, and meaningful real-world problems
 
 ## Let's Connect
